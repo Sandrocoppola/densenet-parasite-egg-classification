@@ -1,0 +1,8 @@
+*.pth
+*.pt
+*.csv
+data/
+__pycache__/
+.ipynb_checkpoints/
+.env
+kaggle.json
